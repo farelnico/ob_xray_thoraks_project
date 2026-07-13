@@ -1,0 +1,7 @@
+train: G:/ob_xray_thoraks_project/dataset_augmented/train/images
+val: G:/ob_xray_thoraks_project/dataset_augmented/valid/images
+test: G:/ob_xray_thoraks_project/dataset_augmented/test/images
+nc: 2
+names:
+- normal
+- tbc

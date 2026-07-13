@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 2
+names: ['normal', 'tbc']
+
+roboflow:
+  workspace: aisyahcare-clinic
+  project: x-ray-thoraks-tbc
+  version: 7
+  license: Private
+  url: https://app.roboflow.com/aisyahcare-clinic/x-ray-thoraks-tbc/7
